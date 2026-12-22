@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js / Vercel
+.next/
+out/
+.vercel/
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Dataset archives & extracted data (fetched at seed time)
+Dataset/
+*.zip
+data/
+
+# Test & coverage
+coverage/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
